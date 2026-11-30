@@ -1,15 +1,20 @@
 import requests
 
-def get_dog(breed):
-    url = "https://dogapi.dog/api/v2"
+def get_dog(number):
+    url = f"https://dogapi.dog/api/v2/facts?limit={number}"
     while url:
         response = requests.get(url)
         data = response.json()
+        return data["data"] if "data" in data else []
         
-        #The code below searches through the dog breeds and finds the one that matches to the user's inpujt
-        for dog in data["data"]: 
-            attributes = dog["attributes"]
-            if attributes["name"].lower() == breed.lower():
-                return attributes
-        url = data["links"]["next"]
-    return None
+
+if __name__ == "__main__":
+    while True:
+        number = input("Please enter the number of dog facts you would wish to hear (1-5), or x to exit")
+        
+        if number.lower() != "x":
+            print("Thanks for using Dog Facts!")
+            break
+            
+            if dog:
+                print("\n Dog Breed Information")
