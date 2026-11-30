@@ -10,11 +10,17 @@ def get_dog(number):
 
 if __name__ == "__main__":
     while True:
-        number = input("Please enter the number of dog facts you would wish to hear (1-5), or x to exit")
+        number = input("Please enter the number of dog facts you would wish to hear (1-5), or x to exit\n")
         
-        if number.lower() != "x":
+        if number.lower() == "x":
             print("Thanks for using Dog Facts!")
             break
+        elif number in ["1", "2", "3", "4", "5"]:
+            facts = get_dog(number)
             
-            if dog:
-                print("\n Dog Breed Information")
+            print ("\n Fun Dog Facts\n")
+            for fact in facts:
+                print (fact["attributes"]["body"])
+                print()
+        else:
+            print("Please enter a number between 1 and 5")
