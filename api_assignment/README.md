@@ -58,3 +58,8 @@ The purpose of this webpage is to make learning about dogs more entertaining and
 - Provide a simple, interactive, and user-friendly interface.
 
 By combining these two API services, PawFacts will provide an enjoyable educational experience that encourages users to discover new and interesting information about dogs.
+
+### Wireframe
+![alt text](image.png)
+
+### Steps to Accomplish the Development
