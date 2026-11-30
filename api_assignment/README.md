@@ -50,9 +50,7 @@ The purpose of this webpage is to make learning about dogs more entertaining and
 
 ### Proposed Webpage Features
 
-- Select the number of dog facts to display.
-- Generate random dog facts.
-- Display random dog photographs.
+- Click a button to generate both random dog facts, and display a random dog.
 - Generate new photographs without changing the facts.
 - Generate new facts without changing the photographs.
 - Provide a simple, interactive, and user-friendly interface.
@@ -60,6 +58,6 @@ The purpose of this webpage is to make learning about dogs more entertaining and
 By combining these two API services, PawFacts will provide an enjoyable educational experience that encourages users to discover new and interesting information about dogs.
 
 ### Wireframe
-![alt text](image.png)
-
+![
+](image-1.png)
 ### Steps to Accomplish the Development
