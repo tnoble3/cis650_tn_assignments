@@ -61,3 +61,67 @@ By combining these two API services, PawFacts will provide an enjoyable educatio
 ![
 ](image-1.png)
 ### Steps to Accomplish the Development
+The following steps will be taken to develop the PawFacts webpage:
+
+1. Review API Documentation
+
+    Review the documentation for the Dog API and Dog CEO API to understand their endpoints, request parameters, and JSON response structures.
+
+2. Set Up the Development Environment
+    
+    Create a project folder in Visual Studio Code and install the necessary Python packages, including Flask and Requests.
+
+3. Develop the Backend
+
+    Use the Flask framework to develop the backend of the webpage. Flask will handle user requests, communicate with the API services, and return the retrieved information to the frontend.
+
+4. Integrate the Dog API
+
+    Use the Python Requests library to send HTTP GET requests to the Dog API. Extract the random dog fact from the JSON response so that it can be displayed on the webpage.
+
+5. Integrate the Dog CEO API
+
+    Use the Requests library to send HTTP GET requests to the Dog CEO API. Extract the image URL from the JSON response and use it to display a random dog photograph.
+
+6. Develop the Frontend
+
+    Use HTML and CSS to develop the webpage based on the wireframe created in draw.io. This will include the navigation bar, webpage title, buttons, dog photograph, and fun fact display section.
+
+7. Implement Interactive Buttons
+
+    - Use JavaScript to implement the functionality of the three buttons:
+
+    - Generate a dog fun fact and picture: Retrieves a new fact and photograph from both API services.
+
+    - Generate a new image: Retrieves a new dog photograph without changing the displayed fact.
+
+    - Generate a new fact: Retrieves a new dog fact without changing the displayed photograph.
+
+JavaScript will allow these elements to be updated without refreshing the entire webpage.
+
+8. Implement Error Handling
+
+    Implement error handling to display appropriate messages if either API service is unavailable or fails to return the requested information.
+
+9. Test the Webpage
+
+    Test each button to ensure that the correct API service is called and the appropriate content is updated. Additionally, test the webpage on different screen sizes to ensure that the layout is responsive and user-friendly.
+
+10. Deploy the Webpage
+
+    Once development and testing are completed, deploy the Flask application using a web hosting platform that supports Python applications.
+
+### Libraries, Packages, and Technologies
+
+| Library, Package, or Technology | Purpose |
+|---|---|
+| Python | Develop the backend of the web application. |
+| Flask | Create the web application and handle user requests. |
+| Requests | Send HTTP GET requests to both API services. |
+| Jinja2 | Render HTML templates and display dynamic content. |
+| HTML | Create the structure of the webpage. |
+| CSS | Style the webpage according to the wireframe. |
+| JavaScript | Implement interactive buttons and dynamically update content. |
+| JSON | Exchange and process data retrieved from the API services. |
+| Draw.io | Design the webpage wireframe. |
+| Git | Maintain version control and store project files and documentation. |
